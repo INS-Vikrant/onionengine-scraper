@@ -6,7 +6,7 @@ A Python-based tool to scrape search results from OnionEngine using reverse-engi
 
 ## 📦 Repository
 
-👉 https://github.com/vikrant-project/onionengine-scraper.git
+👉 https://github.com/vikrantproject/onionengine-scraper.git
 
 ---
 
